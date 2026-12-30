@@ -1,0 +1,529 @@
+[Version]
+Signature="$WINDOWS NT$"
+Class=Ports
+ClassGuid={4D36E978-E325-11CE-BFC1-08002BE10318}
+Provider=%Mfg%
+DriverVer=01/11/2023,2.0.2.0
+CatalogFile=vd_cdcacm.cat
+
+; ================= Device Install section =====================
+
+[ControlFlags]
+ExcludeFromSelect=*
+
+[Manufacturer]
+%Mfg%=DeviceList,NTx86,NTamd64
+
+[SourceDisksFiles]
+vd_cdcacm.sys=1
+
+[SourceDisksNames]
+1=%Disk_Description%,
+
+[DestinationDirs]
+DefaultDestDir=12
+
+[DeviceList]
+;for upgrade single interface
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2020
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_3426&PID_2020
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2021
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2022
+
+;PNP2.1 PORT INFO
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_03
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_02
+%PROVIDER_3GGPSDeviceDesc%       = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_05
+%PROVIDER_ControlDeviceDesc%     = CTRL_DevInstall, USB\VID_12D1&Subclass_02&Prot_06	
+%PROVIDER_3GBTDeviceDesc%        = BT_DevInstall, USB\VID_12D1&Subclass_02&Prot_0A
+
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_12
+%PROVIDER_DIAGDeviceDesc%        = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_13
+%PROVIDER_GPSDeviceDesc%         = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_14
+
+
+%PROVIDER_ShellADeviceDesc%      = SHELL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_18
+%PROVIDER_ShellBDeviceDesc%      = SHELL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_19
+%PROVIDER_SerialADeviceDesc%     = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_1A
+%PROVIDER_SerialBDeviceDesc%     = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_1B
+%PROVIDER_SerialCDeviceDesc%     = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_02&Prot_1C
+
+%3GPCUIDeviceDesc%             = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_62
+%3GDIAGDeviceDesc%             = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_63
+%3GGPSDeviceDesc%              = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_65
+%3GControlDeviceDesc%          = CTRL_DevInstall, USB\VID_12D1&Subclass_02&Prot_66
+%3GBTDeviceDesc%               = BT_DevInstall, USB\VID_12D1&Subclass_02&Prot_6A
+
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_72
+%DIAGDeviceDesc%               = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_73
+%GPSDeviceDesc%                = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_74
+
+%ShellADeviceDesc%             = SHELL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_78
+%ShellBDeviceDesc%             = SHELL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_79
+%SerialADeviceDesc%            = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_7A
+%SerialBDeviceDesc%            = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_7B
+%SerialCDeviceDesc%            = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_02&Prot_7C
+
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_03
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_02
+%PROVIDER_3GGPSDeviceDesc%       = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_05
+%PROVIDER_ControlDeviceDesc%     = CTRL_DevInstall, USB\VID_12D1&Subclass_03&Prot_06	
+%PROVIDER_BTDeviceDesc%          = BT_DevInstall, USB\VID_12D1&Subclass_03&Prot_0A
+
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_12
+%PROVIDER_DIAGDeviceDesc%        = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_13
+%PROVIDER_GPSDeviceDesc%         = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_14
+
+
+%PROVIDER_ShellADeviceDesc%      = SHELL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_18
+%PROVIDER_ShellBDeviceDesc%      = SHELL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_19
+%PROVIDER_SerialADeviceDesc%     = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_1A
+%PROVIDER_SerialBDeviceDesc%     = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_1B
+%PROVIDER_SerialCDeviceDesc%     = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_03&Prot_1C
+
+; CUSTOMIZE ACM PORT
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_62
+%DIAGDeviceDesc%               = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_63
+%GPSDeviceDesc%                = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_65
+%ControlDeviceDesc%            = CTRL_DevInstall, USB\VID_12D1&Subclass_03&Prot_66
+%BTDeviceDesc%                 = BT_DevInstall, USB\VID_12D1&Subclass_03&Prot_6A
+
+%3GPCUIDeviceDesc%             = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_72
+%3GDIAGDeviceDesc%             = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_73
+%3GGPSDeviceDesc%              = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_74
+
+%ShellADeviceDesc%             = SHELL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_78
+%ShellBDeviceDesc%             = SHELL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_79
+%SerialADeviceDesc%            = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_7A
+%SerialBDeviceDesc%            = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_7B
+%SerialCDeviceDesc%            = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_03&Prot_7C
+
+;TD PID
+%PROVIDER_3GDIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_03&Prot_03
+%PROVIDER_ControlDeviceDesc% = CTRL_DevInstall, USB\VID_3466&Subclass_03&Prot_06
+%PROVIDER_BTDeviceDesc% = BT_DevInstall, USB\VID_3466&Subclass_03&Prot_0A
+%PROVIDER_PCUIDeviceDesc% = PCUI_DevInstall, USB\VID_3466&Subclass_03&Prot_12
+%PROVIDER_DIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_03&Prot_13
+%PROVIDER_GPSDeviceDesc% = GPS_DevInstall, USB\VID_3466&Subclass_03&Prot_14
+%PROVIDER_ShellADeviceDesc% = SHELL_A_DevInstall, USB\VID_3466&Subclass_03&Prot_18
+%PROVIDER_3GDIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_06&Prot_03
+%PROVIDER_SerialBDeviceDesc% = SERIAL_B_DevInstall, USB\VID_3466&Subclass_06&Prot_1B
+%PROVIDER_SerialCDeviceDesc% = SERIAL_C_DevInstall, USB\VID_3466&Subclass_06&Prot_1C
+%PROVIDER_GPSDeviceDesc% = GPS_DevInstall, USB\VID_3466&Subclass_06&Prot_14
+%PROVIDER_DIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_06&Prot_13
+%PROVIDER_PCUIDeviceDesc% = PCUI_DevInstall, USB\VID_3466&Subclass_06&Prot_12
+
+; for certification test
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&PID_158F&MI_01
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&PID_158F&MI_02
+
+; Windows XP and later
+[DeviceList.NTx86]
+;for upgrade single interface
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2020
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_3426&PID_2020
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2021
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2022
+
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_03
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_02
+%PROVIDER_3GGPSDeviceDesc%       = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_05
+%PROVIDER_ControlDeviceDesc%     = CTRL_DevInstall, USB\VID_12D1&Subclass_02&Prot_06	
+%PROVIDER_3GBTDeviceDesc%        = BT_DevInstall, USB\VID_12D1&Subclass_02&Prot_0A
+
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_12
+%PROVIDER_DIAGDeviceDesc%        = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_13
+%PROVIDER_GPSDeviceDesc%         = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_14
+
+
+%PROVIDER_ShellADeviceDesc%      = SHELL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_18
+%PROVIDER_ShellBDeviceDesc%      = SHELL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_19
+%PROVIDER_SerialADeviceDesc%     = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_1A
+%PROVIDER_SerialBDeviceDesc%     = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_1B
+%PROVIDER_SerialCDeviceDesc%     = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_02&Prot_1C
+
+%3GPCUIDeviceDesc%             = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_62
+%3GDIAGDeviceDesc%             = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_63
+%3GGPSDeviceDesc%              = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_65
+%3GControlDeviceDesc%          = CTRL_DevInstall, USB\VID_12D1&Subclass_02&Prot_66
+%3GBTDeviceDesc%               = BT_DevInstall, USB\VID_12D1&Subclass_02&Prot_6A
+
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_72
+%DIAGDeviceDesc%               = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_73
+%GPSDeviceDesc%                = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_74
+
+%ShellADeviceDesc%             = SHELL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_78
+%ShellBDeviceDesc%             = SHELL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_79
+%SerialADeviceDesc%            = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_7A
+%SerialBDeviceDesc%            = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_7B
+%SerialCDeviceDesc%            = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_02&Prot_7C
+
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_03
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_02
+%PROVIDER_3GGPSDeviceDesc%       = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_05
+%PROVIDER_ControlDeviceDesc%     = CTRL_DevInstall, USB\VID_12D1&Subclass_03&Prot_06
+%PROVIDER_BTDeviceDesc%          = BT_DevInstall, USB\VID_12D1&Subclass_03&Prot_0A
+
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_12
+%PROVIDER_DIAGDeviceDesc%        = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_13
+%PROVIDER_GPSDeviceDesc%         = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_14
+
+%PROVIDER_ShellADeviceDesc%      = SHELL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_18
+%PROVIDER_ShellBDeviceDesc%      = SHELL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_19
+%PROVIDER_SerialADeviceDesc%     = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_1A
+%PROVIDER_SerialBDeviceDesc%     = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_1B
+%PROVIDER_SerialCDeviceDesc%     = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_03&Prot_1C
+
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_62
+%DIAGDeviceDesc%               = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_63
+%GPSDeviceDesc%                = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_65
+%ControlDeviceDesc%            = CTRL_DevInstall, USB\VID_12D1&Subclass_03&Prot_66
+%BTDeviceDesc%                 = BT_DevInstall, USB\VID_12D1&Subclass_03&Prot_6A
+
+%3GPCUIDeviceDesc%             = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_72
+%3GDIAGDeviceDesc%             = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_73
+%3GGPSDeviceDesc%              = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_74
+
+%ShellADeviceDesc%             = SHELL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_78
+%ShellBDeviceDesc%             = SHELL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_79
+%SerialADeviceDesc%            = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_7A
+%SerialBDeviceDesc%            = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_7B
+%SerialCDeviceDesc%            = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_03&Prot_7C
+
+;TD PID
+%PROVIDER_3GDIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_03&Prot_03
+%PROVIDER_ControlDeviceDesc% = CTRL_DevInstall, USB\VID_3466&Subclass_03&Prot_06
+%PROVIDER_BTDeviceDesc% = BT_DevInstall, USB\VID_3466&Subclass_03&Prot_0A
+%PROVIDER_PCUIDeviceDesc% = PCUI_DevInstall, USB\VID_3466&Subclass_03&Prot_12
+%PROVIDER_DIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_03&Prot_13
+%PROVIDER_GPSDeviceDesc% = GPS_DevInstall, USB\VID_3466&Subclass_03&Prot_14
+%PROVIDER_ShellADeviceDesc% = SHELL_A_DevInstall, USB\VID_3466&Subclass_03&Prot_18
+%PROVIDER_3GDIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_06&Prot_03
+%PROVIDER_SerialBDeviceDesc% = SERIAL_B_DevInstall, USB\VID_3466&Subclass_06&Prot_1B
+%PROVIDER_SerialCDeviceDesc% = SERIAL_C_DevInstall, USB\VID_3466&Subclass_06&Prot_1C
+%PROVIDER_GPSDeviceDesc% = GPS_DevInstall, USB\VID_3466&Subclass_06&Prot_14
+%PROVIDER_DIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_06&Prot_13
+%PROVIDER_PCUIDeviceDesc% = PCUI_DevInstall, USB\VID_3466&Subclass_06&Prot_12
+
+; for certification test
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&PID_158F&MI_01
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&PID_158F&MI_02
+
+[DeviceList.NTamd64]
+;for upgrade single interface
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2020
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_3426&PID_2020
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2021
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&PID_2022
+
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_03
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_02
+%PROVIDER_3GGPSDeviceDesc%       = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_05
+%PROVIDER_ControlDeviceDesc%     = CTRL_DevInstall, USB\VID_12D1&Subclass_02&Prot_06
+%PROVIDER_3GBTDeviceDesc%        = BT_DevInstall, USB\VID_12D1&Subclass_02&Prot_0A
+
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_12
+%PROVIDER_DIAGDeviceDesc%        = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_13
+%PROVIDER_GPSDeviceDesc%         = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_14
+
+%PROVIDER_ShellADeviceDesc%      = SHELL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_18
+%PROVIDER_ShellBDeviceDesc%      = SHELL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_19
+%PROVIDER_SerialADeviceDesc%     = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_1A
+%PROVIDER_SerialBDeviceDesc%     = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_1B
+%PROVIDER_SerialCDeviceDesc%     = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_02&Prot_1C
+
+%3GPCUIDeviceDesc%             = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_62
+%3GDIAGDeviceDesc%             = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_63
+%3GGPSDeviceDesc%              = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_65
+%3GControlDeviceDesc%          = CTRL_DevInstall, USB\VID_12D1&Subclass_02&Prot_66
+%3GBTDeviceDesc%               = BT_DevInstall, USB\VID_12D1&Subclass_02&Prot_6A
+
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_12D1&Subclass_02&Prot_72
+%DIAGDeviceDesc%               = DIAG_DevInstall, USB\VID_12D1&Subclass_02&Prot_73
+%GPSDeviceDesc%                = GPS_DevInstall, USB\VID_12D1&Subclass_02&Prot_74
+
+%ShellADeviceDesc%             = SHELL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_78
+%ShellBDeviceDesc%             = SHELL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_79
+%SerialADeviceDesc%            = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_02&Prot_7A
+%SerialBDeviceDesc%            = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_02&Prot_7B
+%SerialCDeviceDesc%            = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_02&Prot_7C
+
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_03
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_02
+%PROVIDER_3GGPSDeviceDesc%       = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_05
+%PROVIDER_ControlDeviceDesc%     = CTRL_DevInstall, USB\VID_12D1&Subclass_03&Prot_06
+%PROVIDER_BTDeviceDesc%          = BT_DevInstall, USB\VID_12D1&Subclass_03&Prot_0A
+
+%PROVIDER_PCUIDeviceDesc%        = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_12
+%PROVIDER_DIAGDeviceDesc%        = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_13
+%PROVIDER_GPSDeviceDesc%         = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_14
+
+%PROVIDER_ShellADeviceDesc%      = SHELL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_18
+%PROVIDER_ShellBDeviceDesc%      = SHELL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_19
+%PROVIDER_SerialADeviceDesc%     = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_1A
+%PROVIDER_SerialBDeviceDesc%     = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_1B
+%PROVIDER_SerialCDeviceDesc%     = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_03&Prot_1C
+
+%PCUIDeviceDesc%               = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_62
+%DIAGDeviceDesc%               = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_63
+%GPSDeviceDesc%                = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_65
+%ControlDeviceDesc%            = CTRL_DevInstall, USB\VID_12D1&Subclass_03&Prot_66
+%BTDeviceDesc%                 = BT_DevInstall, USB\VID_12D1&Subclass_03&Prot_6A
+
+%3GPCUIDeviceDesc%             = PCUI_DevInstall, USB\VID_12D1&Subclass_03&Prot_72
+%3GDIAGDeviceDesc%             = DIAG_DevInstall, USB\VID_12D1&Subclass_03&Prot_73
+%3GGPSDeviceDesc%              = GPS_DevInstall, USB\VID_12D1&Subclass_03&Prot_74
+
+%ShellADeviceDesc%             = SHELL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_78
+%ShellBDeviceDesc%             = SHELL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_79
+%SerialADeviceDesc%            = SERIAL_A_DevInstall, USB\VID_12D1&Subclass_03&Prot_7A
+%SerialBDeviceDesc%            = SERIAL_B_DevInstall, USB\VID_12D1&Subclass_03&Prot_7B
+%SerialCDeviceDesc%            = SERIAL_C_DevInstall, USB\VID_12D1&Subclass_03&Prot_7C
+
+;TD PID
+%PROVIDER_3GDIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_03&Prot_03
+%PROVIDER_ControlDeviceDesc% = CTRL_DevInstall, USB\VID_3466&Subclass_03&Prot_06
+%PROVIDER_BTDeviceDesc% = BT_DevInstall, USB\VID_3466&Subclass_03&Prot_0A
+%PROVIDER_PCUIDeviceDesc% = PCUI_DevInstall, USB\VID_3466&Subclass_03&Prot_12
+%PROVIDER_DIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_03&Prot_13
+%PROVIDER_GPSDeviceDesc% = GPS_DevInstall, USB\VID_3466&Subclass_03&Prot_14
+%PROVIDER_ShellADeviceDesc% = SHELL_A_DevInstall, USB\VID_3466&Subclass_03&Prot_18
+%PROVIDER_3GDIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_06&Prot_03
+%PROVIDER_SerialBDeviceDesc% = SERIAL_B_DevInstall, USB\VID_3466&Subclass_06&Prot_1B
+%PROVIDER_SerialCDeviceDesc% = SERIAL_C_DevInstall, USB\VID_3466&Subclass_06&Prot_1C
+%PROVIDER_GPSDeviceDesc% = GPS_DevInstall, USB\VID_3466&Subclass_06&Prot_14
+%PROVIDER_DIAGDeviceDesc% = DIAG_DevInstall, USB\VID_3466&Subclass_06&Prot_13
+%PROVIDER_PCUIDeviceDesc% = PCUI_DevInstall, USB\VID_3466&Subclass_06&Prot_12
+
+; for certification test
+%PROVIDER_3GPCUIDeviceDesc%      = PCUI_DevInstall, USB\VID_12D1&PID_158F&MI_01
+%PROVIDER_3GDIAGDeviceDesc%      = DIAG_DevInstall, USB\VID_12D1&PID_158F&MI_02
+
+[DIAG_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, DIAG_Identify_AddReg
+
+[PCUI_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, PCUI_Identify_AddReg
+
+[CTRL_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, CTRL_Identify_AddReg
+
+[BT_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, BT_Identify_AddReg
+
+[FP_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, FP_Identify_AddReg
+
+[PCVOICE_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, PCVOICE_Identify_AddReg
+
+[GPS_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, GPS_Identify_AddReg
+
+[SHELL_A_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, SHELL_A_Identify_AddReg
+
+[SHELL_B_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, SHELL_B_Identify_AddReg
+
+[SERIAL_A_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, SERIAL_A_Identify_AddReg
+
+[SERIAL_B_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, SERIAL_B_Identify_AddReg
+
+[SERIAL_C_DevInstall.NT]
+CopyFiles = DevInstall_CopyFiles
+AddReg = DevInstall_AddReg, SERIAL_C_Identify_AddReg
+
+[DevInstall_CopyFiles]
+vd_cdcacm.sys,,,0x6    ; COPYFLG_NOSKIP | COPYFLG_NOVERSIONCHECK
+
+[DIAG_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[PCUI_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[CTRL_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[BT_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[FP_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[PCVOICE_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[GPS_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[SHELL_A_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[SHELL_B_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[SERIAL_A_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[SERIAL_B_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[SERIAL_C_DevInstall.NT.Services]
+AddService = %ServiceName%, 0x00000002, DevInstall_AddService 
+
+[DevInstall_AddService]
+ServiceType   = 1                  ; SERVICE_KERNEL_DRIVER
+StartType     = 3                  ; SERVICE_DEMAND_START
+ErrorControl  = 1                  ; SERVICE_ERROR_NORMAL
+ServiceBinary = %12%\vd_cdcacm.sys
+Addreg = DevInstall_AddService_Addreg
+
+[DevInstall_AddService_Addreg]
+HKR, Parameters, DebugLevel, 0x00010001, 0
+HKR, Parameters, DebugPrintCom, 0x00010001, 0
+HKR, Parameters, ControlMask, 0x00010001, 0x00000001
+
+[DIAG_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[PCUI_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[CTRL_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[BT_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[FP_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[PCVOICE_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[GPS_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[SHELL_A_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[SHELL_B_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[SERIAL_A_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[SERIAL_B_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[SERIAL_C_DevInstall.NT.HW]
+AddReg = DevInstall_NT_HW_AddReg
+
+[DevInstall_NT_HW_AddReg]
+HKR,, "ReadBufferSize", 0x00010001, 0x10000 
+HKR,, "ReadBufferNumber", 0x00010001, 0x20
+HKR,, "MaxOutputTransferSize", 0x00010001, 0x1000
+HKR,, "ControlReuqestNumber", 0x00010001, 0x40
+HKR,, "DataRequestNumber", 0x00010001, 0x40
+HKR,, "SelectiveSuspendIdleTime", 0x00010001, 0x05
+
+;-------------- Add standard properties page (displayed in Device Manager)
+[DevInstall_AddReg]
+HKR,,PortSubClass,1,01 ; "01" stands for serial port
+HKR,,EnumPropPages32,,"MsPorts.dll,SerialPortPropPageProvider"
+
+[DIAG_Identify_AddReg]
+HKR,,PortIdentify,,VDDIAG 
+
+[PCUI_Identify_AddReg]
+HKR,,PortIdentify,,VDPCUI 
+
+[CTRL_Identify_AddReg]
+HKR,,PortIdentify,,VDCONTROL 
+
+[BT_Identify_AddReg]
+HKR,,PortIdentify,,VDBLUETOOTH 
+
+[FP_Identify_AddReg]
+HKR,,PortIdentify,,VDFINGERPRINT 
+
+[PCVOICE_Identify_AddReg]
+HKR,,PortIdentify,,VDPCVOICE 
+
+[GPS_Identify_AddReg]
+HKR,,PortIdentify,,VDGPS 
+
+[SHELL_A_Identify_AddReg]
+HKR,,PortIdentify,,VDSHELLA 
+
+[SHELL_B_Identify_AddReg]
+HKR,,PortIdentify,,VDSHELLB 
+
+[SERIAL_A_Identify_AddReg]
+HKR,,PortIdentify,,VDSERIALA 
+
+[SERIAL_B_Identify_AddReg]
+HKR,,PortIdentify,,VDSERIALB 
+
+[SERIAL_C_Identify_AddReg]
+HKR,,PortIdentify,,VDSERIALC 
+
+[Strings]
+PROVIDER_ShellADeviceDesc     = "TDTECH Broadband - ShellA"
+PROVIDER_ShellBDeviceDesc     = "TDTECH Broadband - ShellB"
+PROVIDER_SerialADeviceDesc    = "TDTECH Broadband - SerialA"
+PROVIDER_SerialBDeviceDesc    = "TDTECH Broadband - SerialB"
+PROVIDER_SerialCDeviceDesc    = "TDTECH Broadband - SerialC"
+
+ShellADeviceDesc            = "Mobile Broadband - ShellA"
+ShellBDeviceDesc            = "Mobile Broadband - ShellB"
+SerialADeviceDesc           = "Mobile Broadband - SerialA"
+SerialBDeviceDesc           = "Mobile Broadband - SerialB"
+SerialCDeviceDesc           = "Mobile Broadband - SerialC"
+
+PROVIDER_3GDIAGDeviceDesc     = "TDTECH Connect - 3G Application Interface"
+PROVIDER_3GPCUIDeviceDesc     = "TDTECH Connect - 3G PC UI Interface"
+PROVIDER_3GGPSDeviceDesc      = "TDTECH Connect - 3G GPS Interface"
+PROVIDER_3GBTDeviceDesc       = "TDTECH Connect - Bluetooth Interface"
+
+
+PROVIDER_PCUIDeviceDesc       = "TDTECH Connect - PC UI Interface"
+PROVIDER_GPSDeviceDesc        = "TDTECH Connect - GPS Interface"
+PROVIDER_DIAGDeviceDesc       = "TDTECH Connect - Application Interface"
+PROVIDER_BTDeviceDesc         = "TDTECH Connect - Bluetooth Interface"
+PROVIDER_ControlDeviceDesc    = "TDTECH Connect - Control Interface"
+
+
+3GDIAGDeviceDesc            = "Mobile Connect - 3G Application Interface"
+3GPCUIDeviceDesc            = "Mobile Connect - 3G PC UI Interface"
+3GGPSDeviceDesc             = "Mobile Connect - 3G GPS Interface"
+3GBTDeviceDesc              = "Mobile Connect - 3G Bluetooth Interface"
+3GControlDeviceDesc         = "Mobile Connect - 3G Control Interface"
+
+DIAGDeviceDesc              = "Mobile Connect - Application Interface"
+PCUIDeviceDesc              = "Mobile Connect - PC UI Interface"
+GPSDeviceDesc               = "Mobile Connect - GPS Interface"
+
+BTDeviceDesc                = "Mobile Connect - Bluetooth Interface"
+ControlDeviceDesc           = "Mobile Connect - Control Interface"
+
+
+Mfg = "TD Tech Ltd."
+Disk_Description = "Driver Installation Disk"
+ServiceName = "vdusb_cdcacm"
+

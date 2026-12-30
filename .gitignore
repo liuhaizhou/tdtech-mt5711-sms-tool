@@ -1,0 +1,6 @@
+third_party/
+*.log
+*.zip
+*.exe
+*.msi
+.DS_Store

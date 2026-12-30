@@ -1,0 +1,78 @@
+[Version]
+Signature="$WINDOWS NT$"
+Class=USB
+ClassGuid={36FC9E60-C465-11CF-8056-444553540000}
+Provider=%Mfg%
+DriverVer=01/11/2023,2.0.2.0
+CatalogFile=vd_usbenumfilter.cat
+
+[DestinationDirs]
+DefaultDestDir = 12
+
+[SourceDisksNames]
+1 = %DiskId1%,,,""
+
+[SourceDisksFiles]
+vd_usbenumfilter.sys  = 1,,
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%StdMfg%=Standard, NTamd64
+
+[Standard.NTamd64]
+;TD PID
+%BusFilter.DeviceDesc%=Bus_Device, USB\VID_3466&PID_3301
+%BusFilter.DeviceDesc%=Bus_Device, USB\VID_3466&PID_3302
+
+%BusFilter.DeviceDesc%=Bus_Device, USB\VID_12D1&PID_1506
+%BusFilter.DeviceDesc%=Bus_Device, USB\VID_12D1&PID_1507
+%BusFilter.DeviceDesc%=Bus_Device, USB\VID_3426&PID_1507
+; for certification test
+%BusFilter.DeviceDesc%=Bus_Device, USB\VID_12D1&PID_15FF
+
+[Bus_Device.NT]
+Include=usb.inf
+Needs=Composite.Dev.NT
+CopyFiles=Drivers_Dir
+
+[Bus_Device.NT.HW]
+AddReg=Bus_Device.NT.HW.AddReg
+
+[Drivers_Dir]
+vd_usbenumfilter.sys
+
+[Bus_Device.NT.HW.AddReg]
+HKR,,DeviceCharacteristics,0x10001,0x0100         ; Use same security checks on relative opens
+HKR,,Security,,"D:P(A;;GA;;;BA)(A;;GA;;;SY)"      ; Allow generic-all access to Built-in administrators and Local system 
+HKR,,"UpperFilters",0x00010000,"vd_usbenumfilter"
+
+
+;-------------- Service installation
+; Function and filter driver for the bus
+[Bus_Device.NT.Services]
+Include=usb.inf
+Needs=Composite.Dev.NT.Services
+AddService = vd_usbenumfilter,, busupper_Service_Inst
+
+
+; -------------- busupper Driver install section
+[busupper_Service_Inst]
+DisplayName    = %busupper.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START 
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %12%\vd_usbenumfilter.sys
+LoadOrderGroup = PNP Filter
+
+[Strings]
+SPSVCINST_ASSOCSERVICE= 0x00000002
+Mfg = "TD Tech Ltd."
+StdMfg = "(Standard system devices)"
+DiskId1 = "Bus Installation Disk #1"
+BusFilter.DeviceDesc = "USB Composite Device"
+busupper.SVCDESC = "TDTECH_CompositeFilter"
+
+

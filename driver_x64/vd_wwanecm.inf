@@ -1,0 +1,328 @@
+[Version]
+Signature="$WINDOWS NT$"
+Class=Net
+ClassGUID={4d36e972-e325-11ce-bfc1-08002be10318}
+Provider=%Mfg%
+DriverVer=01/11/2023,2.0.2.0
+CatalogFile=vd_wwanecm.cat
+
+[Manufacturer]
+%Mfg% = DeviceList,NTx86,NTamd64
+
+[SourceDisksNames]
+1 = %vd_wwanecm.DiskName%,,,""
+
+[SourceDisksFiles]
+vd_wwanecm.sys  = 1,,
+
+[DeviceList]
+%PNP21_VD_NetworkDesc% = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_16
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_76
+
+%PNP21_VD_3G_NetworkDesc% = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_07
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_67
+
+%PNP21_VD_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_11
+
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_16
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_76
+
+%PNP21_VD_3G_NetworkDesc%  = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_07
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_67
+
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_11
+
+; For E5 that not support WWAN
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_16&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_76&ndis
+
+%PNP21_VD_3G_NetworkDesc%  = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_07&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_67&ndis
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_11&ndis
+
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_16&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_76&ndis
+
+%PNP21_VD_3G_NetworkDesc%  = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_07&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_67&ndis
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_11&ndis
+
+; for certification test
+%PROVIDER_NDISDeviceDesc%    = vd_wwanecm.ndi, USB\VID_12D1&PID_158F&MI_00
+
+;TD PID
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_3466&Subclass_03&Prot_16
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_3466&Subclass_03&Prot_16&ndis
+
+[DeviceList.NTx86]
+;PNP2.1 device info
+%PNP21_VD_NetworkDesc% = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_16
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_76
+
+%PNP21_VD_3G_NetworkDesc% = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_07
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_67
+
+%PNP21_VD_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_11
+
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_16
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_76
+
+%PNP21_VD_3G_NetworkDesc%  = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_07
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_67
+
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_11
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_16&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_76&ndis
+
+%PNP21_VD_3G_NetworkDesc%  = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_07&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_67&ndis
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_11&ndis
+
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_16&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_76&ndis
+
+%PNP21_VD_3G_NetworkDesc%  = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_07&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_67&ndis
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_11&ndis
+
+; for certification test
+%PROVIDER_NDISDeviceDesc% = vd_wwanecm.ndi, USB\VID_12D1&PID_158F&MI_00
+
+;TD PID
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_3466&Subclass_03&Prot_16
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_3466&Subclass_03&Prot_16&ndis
+
+[DeviceList.NTamd64]
+%PNP21_VD_NetworkDesc% = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_16
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_76
+
+%PNP21_VD_3G_NetworkDesc% = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_07
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_67
+
+%PNP21_VD_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_02&Prot_11
+
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_16
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_76
+
+%PNP21_VD_3G_NetworkDesc%  = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_07
+%PNP21_NetworkDesc%        = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_67
+
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_12D1&Subclass_03&Prot_11
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_16&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_76&ndis
+
+%PNP21_VD_3G_NetworkDesc%  = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_07&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_67&ndis
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_02&Prot_11&ndis
+
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_16&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_76&ndis
+
+%PNP21_VD_3G_NetworkDesc%  = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_07&ndis
+%PNP21_NetworkDesc%        = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_67&ndis
+
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_12D1&Subclass_03&Prot_11&ndis
+
+; for certification test
+%PROVIDER_NDISDeviceDesc% = vd_wwanecm.ndi, USB\VID_12D1&PID_158F&MI_00
+
+;TD PID
+%PNP21_VD_NetworkDesc%     = vd_wwanecm.ndi, USB\VID_3466&Subclass_03&Prot_16
+%PNP21_VD_NetworkDesc%     = vd_cdcecm.ndi, USB\VID_3466&Subclass_03&Prot_16&ndis
+
+;-------------------------------------------------------------------------------
+; Virtual Ethernet Adapter
+;
+[vd_wwanecm.ndi]
+*IfType            = 243 ; IF_TYPE_WWANPP
+*MediaType         = 9; NdisMediumWirelessWan
+*PhysicalMediaType = 8 ; NdisPhysicalMediumWirelessWan
+EnableDhcp         = 0 ; DHCP Disabled
+Characteristics    = 0x84 ; NCF_HAS_UI | NCF_PHYSICAL
+BusType            = 15 ; if you specify NCF_PHYSICAL, you must specify bustype
+AddReg             = vd_wwanecm.Reg, ParamsPromiscuous, ParamsFrameType, ParamsIsNtb32, ParamsNTBInputSize, ParamsPacketsAccumulationTimeout, ParamsMaxNumOfDatagramsInNTB, FlowControlTimeOut, DisableAccumulationUpdate, WwanMbimEnable, NcmReinitializeEnable
+CopyFiles          = vd_wwanecm.CopyFiles
+
+; For not support WWAN
+[vd_cdcecm.ndi]
+*IfType            = 6 ;     IF_TYPE_ETHERNET_CSMACD
+*MediaType         = 0 ;     NdisMedium802_3
+*PhysicalMediaType = 14 ;    NdisPhysicalMedium802_3
+EnableDhcp         = 1 ; DHCP Enabled
+Characteristics    = 0x84 ; NCF_HAS_UI | NCF_PHYSICAL
+BusType            = 15 ; if you specify NCF_PHYSICAL, you must specify bustype
+AddReg             = vd_cdcecm.Reg, ParamsPromiscuous, ParamsIsNtb32, ParamsNTBInputSize, ParamsPacketsAccumulationTimeout, ParamsMaxNumOfDatagramsInNTB,FlowControlTimeOut,DisableAccumulationUpdate, NcmReinitializeEnable
+CopyFiles          = vd_wwanecm.CopyFiles
+
+[WWAN_AddReg]
+HKR,, Platform,0x00010001,0x3 
+HKR,, WWAN,0x00010001,0x1
+HKR,, "SelectiveSuspendIdleTime", 0x00010001, 0x05
+[vd_wwanecm.ndi.Services]
+AddService      = %ServiceName%, 2, vd_wwanecm.Service, vd_wwanecm.EventLog
+
+[vd_wwanecm.ndi.HW]
+AddReg = WWAN_AddReg
+
+;-----------------------------------------------------------------------------
+;
+[vd_wwanecm.Reg]
+HKR,    ,                         BusNumber,           0, "0"
+HKR,    ,                         MPRadioState,        0x00010001, 0x00000001       ;RadioState
+HKR, Ndi,                         Service,             0, "vdusb_wwanecm"
+HKR, Ndi\Interfaces,              UpperRange,          0, "flpp4,flpp6"
+HKR, Ndi\Interfaces,              LowerRange,          0, "ppip"
+
+
+[ECM_AddReg]
+HKR,, Platform,0x00010001,0x3 
+HKR,, WWAN,0x00010001,0x0
+HKR,, "SelectiveSuspendIdleTime", 0x00010001, 0x05
+
+[vd_cdcecm.ndi.Services]
+AddService      = %ServiceName%, 2, vd_wwanecm.Service, vd_wwanecm.EventLog
+
+[vd_cdcecm.ndi.HW]
+AddReg = ECM_AddReg
+
+;-----------------------------------------------------------------------------
+;
+[vd_cdcecm.Reg]
+HKR,    ,                         BusNumber,           0, "0"
+HKR, Ndi,                         Service,             0, "vdusb_wwanecm"
+HKR, Ndi\Interfaces,              UpperRange,          0, "ndis5"
+HKR, Ndi\Interfaces,              LowerRange,          0, "ethernet"
+HKR,    ,                         TcpAckFrqEnable,     0x00010001, 0
+
+[ParamsPromiscuous]
+;
+;    Should the physical NIC be set to Promiscuous mode
+;
+HKR, Ndi\Params\Promiscuous,     ParamDesc, , %Promiscuous%
+HKR, Ndi\Params\Promiscuous,     Default,  ,"0"
+HKR, Ndi\Params\Promiscuous,     type, ,      enum
+HKR, Ndi\Params\Promiscuous\enum,"1",  ,     %Promiscuous_Enable%
+HKR, Ndi\Params\Promiscuous\enum,"0",  ,     %Promiscuous_Disable%
+
+[ParamsFrameType]
+HKR, Ndi\Params\FrameType,     ParamDesc, 0, %FrameType%
+HKR, Ndi\Params\FrameType,     type,      0, enum
+HKR, Ndi\Params\FrameType,     Default,   0, "0"
+HKR, Ndi\Params\FrameType\enum,"1",       0, %FrameType_IP%
+HKR, Ndi\Params\FrameType\enum,"0",       0, %FrameType_Ethernet%
+
+[ParamsIsNtb32]
+HKR, Ndi\Params\IsNtb32,      ParamDesc, , %IsNtb32%
+HKR, Ndi\Params\IsNtb32,      Default, , "1"
+HKR, Ndi\Params\IsNtb32,      type, , enum
+HKR, Ndi\Params\IsNtb32\enum, "1", , "Yes"
+HKR, Ndi\Params\IsNtb32\enum, "0", , "No"
+
+[ParamsNTBInputSize]
+HKR, Ndi\Params\NTBInputSize,     ParamDesc, , %NTBInputSize%
+; If the following size is larger than the maximum allowed by the device, the
+; maximum value is used. 0 means to use the maximum allowed value of the device.
+HKR, Ndi\Params\NTBInputSize,     Default, , "0"
+HKR, Ndi\Params\NTBInputSize,     type, , dword
+
+[ParamsPacketsAccumulationTimeout]
+HKR, Ndi\Params\PacketsAccumulationTimeout,     ParamDesc, , %PacketsAccumulationTimeout%
+; Unit of PacketsAccumulationTimeout is usecs. Default value is 20 us.
+HKR, Ndi\Params\PacketsAccumulationTimeout,     Default, , "20"
+HKR, Ndi\Params\PacketsAccumulationTimeout,     type, , dword
+
+[ParamsMaxNumOfDatagramsInNTB]
+HKR, Ndi\Params\MaxNumOfDatagramsInNTB,     ParamDesc, , %MaxNumOfDatagramsInNTB%
+HKR, Ndi\Params\MaxNumOfDatagramsInNTB,     Default, , "64"
+HKR, Ndi\Params\MaxNumOfDatagramsInNTB,     type, , dword
+
+[FlowControlTimeOut]
+HKR, Ndi\Params\FlowControlTimeOut,     ParamDesc, , %FlowControlTimeout%
+HKR, Ndi\Params\FlowControlTimeOut,     Default, , "2800"
+HKR, Ndi\Params\FlowControlTimeOut,     type, , dword
+
+[DisableAccumulationUpdate]
+HKR, Ndi\Params\disable_accumulation_update,     ParamDesc, , %DisableAccumulationUpdate%
+HKR, Ndi\Params\disable_accumulation_update,     Default, , "0"
+HKR, Ndi\Params\disable_accumulation_update,     type, , dword
+
+[WwanMbimEnable]
+HKR, Ndi\Params\WwanMbimEnable, ParamDesc, , %WwanMbimEnable%
+HKR, Ndi\Params\WwanMbimEnable, Default, , "0"
+HKR, Ndi\Params\WwanMbimEnable, type, , dword
+
+[NcmReinitializeEnable]
+HKR, Ndi\Params\NcmReinitializeEnable, ParamDesc, , %NcmReinitializeEnable%
+HKR, Ndi\Params\NcmReinitializeEnable, Default, , "1"
+HKR, Ndi\Params\NcmReinitializeEnable, type, , dword
+
+;-----------------------------------------------------------------------------
+; DestinationDirs
+;
+[DestinationDirs]
+vd_wwanecm.CopyFiles = 12
+
+[vd_wwanecm.CopyFiles]
+vd_wwanecm.sys,,,0x6  ;COPYFLG_NOSKIP | COPYFLG_NOVERSIONCHECK
+;-----------------------------------------------------------------------------
+; Driver and Service Section
+;
+
+[vd_wwanecm.Service]
+ServiceType     = 1 ;%SERVICE_KERNEL_DRIVER%
+StartType       = 3 ;%SERVICE_DEMAND_START%
+ErrorControl    = 1 ;%SERVICE_ERROR_NORMAL%
+ServiceBinary   = %12%\vd_wwanecm.sys
+LoadOrderGroup  = NDIS
+AddReg          = vd_wwanecm.Service.Reg
+
+[vd_wwanecm.Service.Reg]
+HKR, , TextModeFlags,    0x00010001, 0x0001
+HKR, Parameters, DebugLevel, 0x00010001, 0
+HKR, Parameters, WwanLogoTestOn, 0x00010001, 0
+
+[vd_wwanecm.EventLog]
+AddReg = vd_wwanecm.AddEventLog.Reg
+
+[vd_wwanecm.AddEventLog.Reg]
+HKR, , EventMessageFile, 0x00020000, "%%SystemRoot%%\System32\netevent.dll"
+HKR, , TypesSupported,   0x00010001, 7
+
+;-----------------------------------------------------------------------------
+; Localizable Strings
+;
+[Strings]
+Mfg = "TD Tech Ltd."
+
+PROVIDER_NDISDeviceDesc      = "TDTECH Connect - Network Adapter"
+PNP21_VD_3G_NetworkDesc      = "TDTECH Connect - 3G Network Card"
+PNP21_VD_NetworkDesc         = "TDTECH Connect - Network Card"
+PNP21_NetworkDesc            = "TDTECH Connect - Network Card"
+
+vd_wwanecm.DiskName        = "DriverCore Installation Disk"
+Promiscuous                = "Set the physical NIC to promiscuous mode"
+Promiscuous_Disable        = "Disable"
+ServiceName                = "vdusb_wwanecm"
+Promiscuous_Enable         = "Enable"
+FrameType                  = "Frame Type in driver-device communications"
+FrameType_Ethernet         = "Ethernet"
+FrameType_IP               = "IP"
+
+IsNtb32                    = "32bit mode"
+NTBInputSize               = "NTB input size"
+PacketsAccumulationTimeout = "Packets Accumulation Timeout [usec]"
+MaxNumOfDatagramsInNTB     = "Maximum number of datagrams in NTB"
+FlowControlTimeout         = "Flow Control timeout interval in ms"
+DisableAccumulationUpdate  = "Flag to disable NCM accumulation auto updation"
+WwanMbimEnable             = "Flag to enable WWAN MBIM function"
+NcmReinitializeEnable      = "Flag to enable NCM reinitialize after resume"
