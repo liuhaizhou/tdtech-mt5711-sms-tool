@@ -1,5 +1,7 @@
 # TDTECH MT5711_CN USB 短信与 AT 工具
 
+简体中文 | [English](README_EN.md)
+
 针对 **TDTECH / 鼎桥 MT5711_CN 5G RedCap USB 数据卡**（USB `VID_3466:PID_3301`，PC UI 接口 `MI_03`）的 Windows 串口工具包。通过 AT 指令实现 **短信收发（支持中文 PDU/UCS2）**、信号与版本查询，**与 RNDIS 上网互不干扰**。
 
 > 本工具不修改模组固件，不绕过运营商或云控策略，仅使用模组标准 AT 接口。
